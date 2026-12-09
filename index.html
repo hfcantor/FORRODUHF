@@ -21,17 +21,22 @@ h2{font-size:clamp(32px,5vw,50px)}h3{font-size:21px}a{color:inherit}button,input
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;border:0;border-radius:14px;background:var(--sun);color:var(--wine);font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #b97f00,0 14px 20px #0004;transition:transform .1s,box-shadow .1s}
 .btn:active{transform:translateY(5px);box-shadow:0 1px 0 #b97f00,0 3px 6px #0004}.btn.b2{background:var(--paper);box-shadow:0 6px 0 #c3a98a,0 14px 20px #0004}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}.note{font-size:14px}
+#videos,#producoes,#insta,#tiktok,#show,#contratar,#pedido,footer{background:transparent!important}
+body{background:#4d0820;--beat:0}
+.glow{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 80% 55% at 50% 40%,rgb(255 214 120/calc(.07 + var(--beat)*.22)),transparent 70%),radial-gradient(circle at 15% 85%,#ffffff0d,transparent 40%)}
+.rv{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}.rv.vi{opacity:1;transform:none}
+nav a.at:not(.go){color:var(--sun)}#bar{position:absolute;left:0;bottom:0;height:3px;background:var(--sun);width:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 
 <style>
-nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;padding:8px max(5vw,18px);background:var(--deep)}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;padding:8px max(5vw,18px);background:color-mix(in srgb,var(--deep) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 nav b{font:400 18px "Bowlby One",Impact,sans-serif;margin-right:auto;white-space:nowrap}nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 nav .go{background:var(--sun);color:var(--wine);border-radius:10px;padding:0 16px;font-weight:800;white-space:nowrap}
 @media(max-width:640px){nav a:not(.go){display:none}.stage{height:45vh!important;min-height:310px!important}.band{padding-top:76px}}
 .hero{position:relative;background:radial-gradient(circle at 50% 62%,#ff6a3a 0,#e2243a 34%,var(--red) 55%,var(--deep) 100%);overflow:hidden;text-align:center;padding:22px 18px 34px}
 .hero::before{content:"";position:absolute;left:50%;top:62%;width:2400px;height:2400px;margin:-1200px;background:repeating-conic-gradient(#ffd25a1c 0 7deg,transparent 7deg 15deg);-webkit-mask:radial-gradient(#000 10%,transparent 60%);mask:radial-gradient(#000 10%,transparent 60%)}
-.hero>*{position:relative}
+.hero>*{position:relative;z-index:1}.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:180px;background:linear-gradient(transparent,var(--bg,#4d0820));pointer-events:none}
 h1{font-size:clamp(50px,11.5vw,132px);line-height:.95;color:var(--sun);transform:perspective(700px) rotateX(14deg);
 text-shadow:0 1px 0 #e0a00f,0 2px 0 #d2930a,0 3px 0 #c28506,0 4px 0 #b17804,0 5px 0 #9e6a02,0 6px 0 #8a5c00,0 7px 0 #754d00,0 16px 22px #3b0718aa}
 .hero .lead{margin:16px auto 0;font-weight:600}
@@ -52,7 +57,8 @@ text-shadow:0 1px 0 #e0a00f,0 2px 0 #d2930a,0 3px 0 #c28506,0 4px 0 #b17804,0 5p
 .tempo{display:none;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:20px 6px 0;font-weight:600;font-variant-numeric:tabular-nums}.ja .tempo{display:grid}.tempo input{width:100%;height:32px;margin:0;accent-color:var(--sun);cursor:pointer}
 .fim{padding-top:12px;font-weight:800}.mini{position:fixed;z-index:30;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);border-radius:99px;white-space:nowrap}.acts{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
 </style>
-<nav><b>Forró Du HF</b><a href="#videos">Vídeos</a><a href="#show">Shows e preços</a><a href="#contratar">Como contratar</a><a class="go" href="#pedido">Pedir data</a></nav>
+<nav><b>Forró Du HF</b><a href="#videos">Vídeos</a><a href="#show">Shows e preços</a><a href="#contratar">Como contratar</a><a class="go" href="#pedido">Pedir data</a><i id="bar"></i></nav>
+<div class="glow" aria-hidden="true"></div>
 <header class="hero">
 <h1>Forró Du HF</h1>
 <p class="lead">Show de DJ com piseiro, forró e brega, cantado ao vivo por HF e Maya.</p>
@@ -79,12 +85,10 @@ dialog{border:0;padding:0;background:var(--wine);color:var(--paper);width:min(94
 #screen{aspect-ratio:16/9;max-height:70vh;width:100%;background:#12030a;display:grid;place-items:center;text-align:center}#screen>video,#screen>iframe{width:100%;height:100%;max-height:70vh;border:0}#screen p{padding:24px;max-width:42ch}
 .dlg{padding:18px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}.dlg h3{flex:1 1 220px}
 </style>
-<div class="flags" aria-hidden="true"></div>
 <section class="band" id="videos"><div class="in"><h2>Assista antes de contratar</h2><p class="lead">Músicas e clipes do Forró Du HF. Passe para o lado e toque no play.</p>
 <div class="reel" id="reel" tabindex="0" aria-label="Vídeos da banda"></div>
 <div class="ctl"><button class="btn" id="prev" aria-label="Vídeo anterior">‹</button><span id="pos"></span><button class="btn" id="next" aria-label="Próximo vídeo">›</button></div></div></section>
 <style>#producoes{background:#123a7a}</style>
-<div class="flags" aria-hidden="true"></div>
 <section class="band" id="producoes"><div class="in"><h2>Produções originais</h2><p class="lead">Remixes e sets de deep house produzidos pelo HF.</p>
 <div class="reel" id="preel" tabindex="0" aria-label="Produções originais"></div>
 <div class="ctl"><button class="btn" id="pprev" aria-label="Produção anterior">‹</button><span id="ppos"></span><button class="btn" id="pnext" aria-label="Próxima produção">›</button></div></div></section>
@@ -98,19 +102,17 @@ dialog{border:0;padding:0;background:var(--wine);color:var(--paper);width:min(94
 .tela{height:100%;border-radius:22px;overflow:hidden;background:#fff;color:var(--wine);display:grid;place-items:center}.tela>*{grid-area:1/1}.tela iframe{width:100%;height:100%;border:0;background:#fff;pointer-events:none}.ph.on iframe{pointer-events:auto}
 #igreel,#tkreel{padding-top:34px;padding-bottom:52px}#tiktok{background:#7a1552}#tkreel .tela,#tkreel iframe{background:#000;color:#fff}
 </style>
-<div class="flags" aria-hidden="true"></div>
 <section class="band" id="insta"><div class="in"><h2>Direto do Instagram</h2><p class="lead">Palco, festa e bastidores. Toque no play do celular e passe para o lado para ver mais.</p>
 <div class="reel" id="igreel" tabindex="0" aria-label="Vídeos do Instagram"></div>
 <div class="ctl"><button class="btn" id="igprev" aria-label="Vídeo anterior do Instagram">‹</button><span id="igpos"></span><button class="btn" id="ignext" aria-label="Próximo vídeo do Instagram">›</button></div></div></section>
-<div class="flags" aria-hidden="true"></div>
 <section class="band" id="tiktok"><div class="in"><h2>Cantora Maya no TikTok</h2><p class="lead">Maya canta junto com HF no show. Veja ela no microfone e na festa.</p>
 <div class="reel" id="tkreel" tabindex="0" aria-label="Vídeos do TikTok"></div>
 <div class="ctl"><button class="btn" id="tkprev" aria-label="Vídeo anterior do TikTok">‹</button><span id="tkpos"></span><button class="btn" id="tknext" aria-label="Próximo vídeo do TikTok">›</button></div></div></section>
 
 <style>
-#show{background:var(--sun);color:var(--wine)}#show :focus-visible{outline-color:var(--wine)}
+#show{color:var(--paper)}#show .opt>span{color:var(--wine)}#show .opt input:checked+span{color:#fff}#show .parte,#show h3{color:var(--sun)}
 .build{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 44px;margin-top:28px;align-items:start}
-.dio{position:sticky;top:76px;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 75%,#b51c3c,#5a0b22 60%,#2d0512);box-shadow:0 10px 0 #b97f00,0 26px 34px #7a4d0066}
+.dio{position:sticky;top:76px;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 75%,#b51c3c,#5a0b22 60%,#2d0512);box-shadow:0 10px 0 #0a1230,0 26px 34px #0008}
 .dio .cv{height:min(52vh,470px);min-height:300px;touch-action:pan-y;cursor:grab}.dio canvas{display:block;width:100%;height:100%}
 .tot{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:end;justify-content:space-between;padding:14px 20px 18px;background:var(--wine);color:var(--paper)}.tot .big{font-size:clamp(32px,5vw,48px);color:var(--sun);white-space:nowrap}.tot p{font-size:15px}
 fieldset{border:0;padding:0;margin:0 0 26px}legend{font:400 21px "Bowlby One",Impact,sans-serif;padding:0;margin-bottom:12px}
@@ -121,14 +123,13 @@ fieldset{border:0;padding:0;margin:0 0 26px}legend{font:400 21px "Bowlby One",Im
 .parte{margin-top:14px;font-weight:800}.inc{padding:0 0 0 20px;margin-bottom:26px}.inc li{margin:4px 0}.ex{background:#fff3cf;padding:10px 14px;border-radius:10px;margin-top:16px;display:inline-block;font-weight:600}
 @media(max-width:820px){.build{grid-template-columns:minmax(0,1fr)}.dio{top:60px;z-index:5;margin:0 -6px;border-radius:18px}.dio .cv{height:31vh;min-height:215px}.tot{padding:8px 16px 11px}}
 </style>
-<div class="flags" aria-hidden="true"></div>
 <section class="band" id="show"><div class="in"><h2>Monte o show e veja o preço</h2><p class="lead">É show de DJ, com HF e Maya cantando ao vivo. Escolha o tamanho da festa e o lugar.</p>
 <div class="build"><div class="dio"><div class="cv" id="dio" role="img" aria-label="Maquete em 3D do show escolhido"></div><div class="tot" aria-live="polite"><p id="sum"></p><div class="big" id="total"></div></div></div>
 <form id="cfg"><fieldset><legend>Tamanho da festa</legend><div class="types" id="types"></div></fieldset>
 <h3 style="margin-bottom:8px">O que tem no show</h3><ul class="inc" id="inc"></ul>
 <fieldset><legend>Onde é a festa</legend><div class="rows" id="places"></div><p class="parte">Transporte, estadia e alimentação a combinar.</p></fieldset>
 <fieldset><legend>O que o local já tem?</legend><div class="rows" id="extras"></div></fieldset>
-<a class="btn" style="background:var(--red);color:#fff;box-shadow:0 6px 0 var(--deep),0 14px 20px #7a4d0055;width:100%" href="#pedido">Pedir data com esse show</a></form></div></div></section>
+<a class="btn" style="background:var(--red);color:#fff;box-shadow:0 6px 0 var(--deep),0 14px 20px #0006;width:100%" href="#pedido">Pedir data com esse show</a></form></div></div></section>
 
 <style>
 #contratar{background:var(--teal)}.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px 60px;margin-top:30px}
@@ -136,7 +137,6 @@ fieldset{border:0;padding:0;margin:0 0 26px}legend{font:400 21px "Bowlby One",Im
 .need{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px}.need dt{font-weight:800}.need dd{margin:0}
 @media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="flags" aria-hidden="true"></div>
 <section class="band" id="contratar"><div class="in"><h2>Como contratar</h2><div class="cols">
 <ol class="steps"><li><div><h3>Escolha o show</h3><p>Veja os vídeos e monte o show do tamanho da sua festa.</p></div></li><li><div><h3>Peça a data</h3><p>Preencha o pedido. A mensagem já vai pronta para o WhatsApp da banda.</p></div></li><li><div><h3>Combine os detalhes</h3><p>A banda confirma se a data está livre, o valor final e a forma de pagamento.</p></div></li><li><div><h3>Só aproveitar a festa</h3><p>A banda chega antes para montar e passar o som.</p></div></li></ol>
 <div><h3>O que o local precisa ter</h3><dl class="need" id="need"></dl></div></div></div></section>
@@ -148,7 +148,6 @@ fieldset{border:0;padding:0;margin:0 0 26px}legend{font:400 21px "Bowlby One",Im
 footer{background:var(--wine);padding:34px max(5vw,18px) 44px}footer .in{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}footer .big{font-size:28px;color:var(--sun)}
 @media(max-width:520px){.req{grid-template-columns:minmax(0,1fr)}.req .btn{width:100%}}
 </style>
-<div class="flags" aria-hidden="true"></div>
 <section class="band" id="pedido"><div class="in"><h2>Peça a sua data</h2>
 <form class="req" id="req" novalidate><p class="w pick" id="pick"></p>
 <label>Seu nome<input id="f-nome" autocomplete="name"></label><label>Data da festa<input id="f-data" type="date"></label>
@@ -195,7 +194,6 @@ const BANDA={
 <script>{
 const $=s=>document.querySelector(s),B=BANDA,money=v=>'R$ '+v.toLocaleString('pt-BR'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const st={show:1,local:0,ex:new Set()};
-document.querySelectorAll('.flags').forEach((f,k)=>f.innerHTML=Array.from({length:150},(_,i)=>`<i style="--k:${k==4?'#c9132f':'#ffc629'};height:${5+7*Math.round(2.5+1.6*Math.sin(i*.55+k)+1.1*Math.sin(i*1.9))}px"></i>`).join(''));
 const copy=async(b,txt)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);let ok=1;try{await navigator.clipboard.writeText(txt)}catch(e){const a=document.createElement('textarea');a.value=txt;b.after(a);a.select();try{ok=document.execCommand('copy')}catch(e){ok=0}a.remove()}b.textContent=ok?'Copiado':'Não deu para copiar';setTimeout(()=>b.textContent=o,1800)};
 const base=()=>B.link||location.href.split('#')[0];
 
@@ -270,14 +268,25 @@ let song=0;const ENV='0000934391117452402392119441722046853401393123330195007511
 vu.innerHTML='<i></i>'.repeat(20);const barras=[...vu.children],banda=(b,t)=>+(ENV[(t*15|0)*4+b]||0)/9,mmss=t=>(t/60|0)+':'+String(t%60|0).padStart(2,'0');let visto=true;
 const ui=()=>{som.classList.toggle('on',!!song);pb.setAttribute('aria-pressed',song?'true':'false');$('#ptxt').textContent=song?'Tocando o set do HF':au.currentTime>0&&!au.ended?'Toca aqui pra continuar':'Toca aqui pra ouvir minhas produções';mini.hidden=!song||visto;mini.style.display=mini.hidden?'none':''};
 function startSong(){igStop();song=1;som.classList.add('ja');$('#fim').hidden=true;ui();au.play().catch(e=>{if(e.name=='AbortError')return;song=0;ui();$('#ptxt').textContent='O som não abriu. Toque de novo'})}
-function stopSong(){if(!song)return;song=0;au.pause();ui()}
+function stopSong(){if(!song)return;song=0;au.pause();ui();document.documentElement.style.setProperty('--beat',0)}
 pb.onclick=()=>song?stopSong():startSong();mini.onclick=stopSong;au.onpause=()=>{if(song&&!au.ended){song=0;ui()}};au.onplaying=()=>{if(!song){song=1;ui()}};
 au.onended=()=>{song=0;au.currentTime=0;$('#fim').hidden=false;ui()};au.ontimeupdate=()=>{$('#t0').textContent=mmss(au.currentTime);if(document.activeElement!=sk||song)sk.value=au.currentTime};sk.oninput=()=>{au.currentTime=+sk.value;$('#t0').textContent=mmss(+sk.value)};
 if('mediaSession'in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:'Set brega remix',artist:'Forró Du HF'});
 const vio=new IntersectionObserver(x=>{visto=x[0].isIntersecting;ui()});vio.observe(pb);
-const batida=()=>{requestAnimationFrame(batida);if(!song||au.paused)return;const t=au.currentTime;hit.caixa=banda(0,t);if(!calm&&visto)barras.forEach((b,i)=>{const q=i/5|0,v=banda(q,t-(i%5)*.035);b.style.transform=`scaleY(${.1+.9*v*(.65+.35*Math.sin(i*2.1+t*9))})`})};batida();
+const batida=()=>{requestAnimationFrame(batida);if(!song||au.paused)return;const t=au.currentTime;hit.caixa=banda(0,t);document.documentElement.style.setProperty('--beat',banda(0,t).toFixed(2));if(!calm&&visto)barras.forEach((b,i)=>{const q=i/5|0,v=banda(q,t-(i%5)*.035);b.style.transform=`scaleY(${.1+.9*v*(.65+.35*Math.sin(i*2.1+t*9))})`})};batida();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSong()});ui();
-paint();fromHash();addEventListener('hashchange',fromHash);
+paint();fromHash();
+/* fundo que esmaece entre as cores de cada parte */
+const CORES=[['#videos','#4d0820'],['#producoes','#13306b'],['#insta','#3d0f4f'],['#tiktok','#6e1250'],['#show','#1d2a52'],['#contratar','#0b6a70'],['#pedido','#8c0a22'],['footer','#3b0718']].map(([q,c])=>[$(q),c.match(/\w\w/g).map(h=>parseInt(h,16))]);
+const navA=[...document.querySelectorAll('nav a[href^="#"]:not(.go)')];let tic=0;
+const pinta=()=>{tic=0;const m=scrollY+innerHeight*.55;let i=0;while(i<CORES.length-1&&CORES[i+1][0].getBoundingClientRect().top+scrollY<=m)i++;
+ const a=CORES[i],b=CORES[Math.min(i+1,CORES.length-1)],tp=a[0].getBoundingClientRect().top+scrollY,nx=b[0].getBoundingClientRect().top+scrollY,h=Math.max(1,nx-tp),f=a==b?0:Math.max(0,Math.min(1,(m-tp-h*.45)/(h*.55)));
+ const k=a[1].map((v,j)=>Math.round(v+(b[1][j]-v)*f*f*(3-2*f)));document.body.style.background=`rgb(${k})`;document.documentElement.style.setProperty('--bg',`rgb(${k})`);
+ $('#bar').style.width=(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100)+'%';
+ const at=[...navA].reverse().find(l=>{const t=$(l.getAttribute('href'));return t&&t.getBoundingClientRect().top<innerHeight*.5});navA.forEach(l=>l.classList.toggle('at',l==at))};
+addEventListener('scroll',()=>{if(!tic){tic=1;requestAnimationFrame(pinta)}},{passive:true});addEventListener('resize',pinta);pinta();
+/* aparecem com suavidade ao rolar */
+if(!calm&&'IntersectionObserver'in window){const els=document.querySelectorAll('.band h2,.band .lead,.reel,.ctl,.build,.steps li,.need,.req');els.forEach((e,i)=>{e.classList.add('rv');e.style.transitionDelay=(e.matches('.steps li')?[...e.parentNode.children].indexOf(e)*.12:0)+'s'});const ro2=new IntersectionObserver(x=>x.forEach(y=>{if(y.isIntersecting){y.target.classList.add('vi');ro2.unobserve(y.target)}}),{threshold:.12});els.forEach(e=>ro2.observe(e))}addEventListener('hashchange',fromHash);
 
 /* ============ 3D ============ */
 const T=window.THREE;
