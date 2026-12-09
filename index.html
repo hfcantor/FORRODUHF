@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forró Du HF</title>
+<meta name="claude:search" content="Site de divulgação da banda Forró Du HF para contratantes. Tem palco 3D com mesa de DJ, microfone e paredão que tocam, galeria de vídeos, montador de show em 3D com preço por local e pedido de data pelo WhatsApp. Press kit, material de divulgação, site de banda, orçamento de show.">
+<meta name="description" content="Show de DJ com piseiro, forró e brega, cantado ao vivo por HF e Maya. Vídeos e pedido de data.">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="noindex"><meta name="theme-color" content="#8c0a22">
+<meta property="og:type" content="website"><meta property="og:title" content="Forró Du HF"><meta property="og:description" content="Show de DJ cantado ao vivo por HF e Maya. Assista aos vídeos e peça a sua data."><meta property="og:url" content="https://forroduhf.pages.dev/"><meta property="og:image" content="https://forroduhf.pages.dev/capa.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festa, direto, caloroso
+   IDEA: noite de paredão, uma faixa de cor por assunto, separada por equalizador
+   PICTURE: mesa de DJ, microfone e paredão em 3D que tocam de verdade
+   COLOUR/TYPE: vermelho do logo, amarelo de luz de palco, turquesa; Bowlby One + Figtree
+   LAYOUT: celular primeiro; nome, palco, vídeos, monte o show, como contratar */
+:root{color-scheme:light;--red:#c9132f;--deep:#8c0a22;--wine:#3b0718;--sun:#ffc629;--teal:#0b7f86;--paper:#fff6e6}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wine);color:var(--paper);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3,.big{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px)}h3{font-size:21px}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+.band{position:relative;padding:clamp(52px,7vw,92px) max(5vw,18px)}.in{max-width:1180px;margin:auto}.lead{max-width:56ch;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;border:0;border-radius:14px;background:var(--sun);color:var(--wine);font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #b97f00,0 14px 20px #0004;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #b97f00,0 3px 6px #0004}.btn.b2{background:var(--paper);box-shadow:0 6px 0 #c3a98a,0 14px 20px #0004}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}.note{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;padding:8px max(5vw,18px);background:var(--deep)}
+nav b{font:400 18px "Bowlby One",Impact,sans-serif;margin-right:auto;white-space:nowrap}nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+nav .go{background:var(--sun);color:var(--wine);border-radius:10px;padding:0 16px;font-weight:800;white-space:nowrap}
+@media(max-width:640px){nav a:not(.go){display:none}.stage{height:45vh!important;min-height:310px!important}.band{padding-top:76px}}
+.hero{position:relative;background:radial-gradient(circle at 50% 62%,#ff6a3a 0,#e2243a 34%,var(--red) 55%,var(--deep) 100%);overflow:hidden;text-align:center;padding:22px 18px 34px}
+.hero::before{content:"";position:absolute;left:50%;top:62%;width:2400px;height:2400px;margin:-1200px;background:repeating-conic-gradient(#ffd25a1c 0 7deg,transparent 7deg 15deg);-webkit-mask:radial-gradient(#000 10%,transparent 60%);mask:radial-gradient(#000 10%,transparent 60%)}
+.hero>*{position:relative}
+h1{font-size:clamp(50px,11.5vw,132px);line-height:.95;color:var(--sun);transform:perspective(700px) rotateX(14deg);
+text-shadow:0 1px 0 #e0a00f,0 2px 0 #d2930a,0 3px 0 #c28506,0 4px 0 #b17804,0 5px 0 #9e6a02,0 6px 0 #8a5c00,0 7px 0 #754d00,0 16px 22px #3b0718aa}
+.hero .lead{margin:16px auto 0;font-weight:600}
+.stage{height:min(58vh,560px);min-height:350px;margin:-6px -18px 0;touch-action:pan-y;cursor:grab}.stage canvas{display:block;width:100%;height:100%}
+.hint{margin:20px 0 0}
+.som{position:relative;max-width:560px;margin:-8px auto 20px}
+.toca{position:relative;display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center;width:100%;min-height:116px;padding:12px 20px 12px 12px;border:0;border-radius:24px;background:var(--sun);color:var(--wine);text-align:left;cursor:pointer;box-shadow:0 8px 0 #b97f00,0 20px 28px #3b071888;transition:transform .1s,box-shadow .1s}
+.toca:active{transform:translateY(6px);box-shadow:0 2px 0 #b97f00,0 6px 10px #3b071888}
+.toca b{display:block;font:400 clamp(19px,5.4vw,25px)/1.1 "Bowlby One",Impact,sans-serif}.toca small{display:block;font-size:15px;font-weight:600;margin-top:5px}
+.disco{position:relative;width:92px;height:92px}.disco i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,var(--red) 0 30%,#000 31% 33%,transparent 34%),conic-gradient(#4a3a40,#120609 12% 38%,#5a484f 50%,#120609 62% 88%,#4a3a40);box-shadow:0 5px 0 #0006;animation:gira 2.2s linear infinite paused}
+.disco i::before{content:"";position:absolute;inset:5px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 2px,#0005 2px 4px);-webkit-mask:radial-gradient(circle,transparent 34%,#000 35%);mask:radial-gradient(circle,transparent 34%,#000 35%)}
+.disco i::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:20px;margin-left:-2px;border-radius:2px;background:#fff9}
+.disco em{position:absolute;inset:27px;border-radius:50%;background:#fff;display:grid;place-items:center}.disco em::before{content:"";margin-left:4px;border:10px solid transparent;border-left:16px solid var(--red);border-right:0}
+.on .disco i{animation-play-state:running}.on .disco em::before{margin:0;width:15px;height:17px;border:solid var(--red);border-width:0 5px}
+.som:not(.on) .toca{animation:chama 3.2s ease-in-out infinite}.som:not(.on)::before{content:"";position:absolute;inset:0;border-radius:24px;border:4px solid var(--sun);animation:onda 1.6s ease-out infinite;pointer-events:none}
+@keyframes gira{to{transform:rotate(360deg)}}@keyframes onda{to{transform:scale(1.07,1.24);opacity:0}}@keyframes chama{0%,78%,100%{rotate:0deg}82%,90%{rotate:-1.6deg}86%,94%{rotate:1.6deg}}
+.vu{display:none;gap:4px;height:34px;align-items:flex-end;margin-top:8px}.on .vu{display:flex}.on .toca small{display:none}.vu i{flex:1;height:100%;background:var(--red);border-radius:3px;transform-origin:bottom;transform:scaleY(.1)}
+.tempo{display:none;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:20px 6px 0;font-weight:600;font-variant-numeric:tabular-nums}.ja .tempo{display:grid}.tempo input{width:100%;height:32px;margin:0;accent-color:var(--sun);cursor:pointer}
+.fim{padding-top:12px;font-weight:800}.mini{position:fixed;z-index:30;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);border-radius:99px;white-space:nowrap}.acts{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+</style>
+<nav><b>Forró Du HF</b><a href="#videos">Vídeos</a><a href="#show">Shows e preços</a><a href="#contratar">Como contratar</a><a class="go" href="#pedido">Pedir data</a></nav>
+<header class="hero">
+<h1>Forró Du HF</h1>
+<p class="lead">Show de DJ com piseiro, forró e brega, cantado ao vivo por HF e Maya.</p>
+<div class="stage" id="stage" role="img" aria-label="Palco em 3D com mesa de DJ, microfone e paredão de som"></div>
+<div class="som" id="som"><button class="toca" id="play" aria-pressed="false"><span class="disco"><i></i><em></em></span><span><b id="ptxt">Toca aqui pra ouvir minhas produções</b><small>Set de brega remixado pelo HF, 1 min 25</small><span class="vu" aria-hidden="true"></span></span></button>
+<div class="tempo"><span id="t0">0:00</span><input type="range" id="seek" min="0" max="85" step="0.1" value="0" aria-label="Ponto da música"><span>1:25</span></div><p class="fim" id="fim" role="status" hidden>Gostou? <a href="#pedido">Leve esse som para a sua festa</a></p></div>
+<audio id="set" src="set-hf.mp3" preload="none"></audio><button class="btn mini" id="mini" hidden>Pausar o som</button>
+<div class="acts"><a class="btn b2" href="#videos">Ver os vídeos</a><a class="btn b2" href="#show">Ver os preços</a></div>
+<p class="hint note">O palco também toca: experimente a mesa, o microfone e as caixas.</p>
+</header>
+
+<style>
+.flags{height:40px;margin-bottom:-40px;position:relative;z-index:3;display:flex;gap:5px;overflow:hidden;align-items:flex-start}
+.flags i{flex:0 0 13px;background:repeating-linear-gradient(var(--k) 0 5px,transparent 5px 7px)}
+#videos{background:var(--wine)}
+.reel{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;perspective:1100px;padding:34px calc(50% - min(39vw,280px)) 46px;margin:0 calc(-1*max(5vw,18px));scrollbar-width:none}.reel::-webkit-scrollbar{display:none}
+.slot{flex:0 0 min(78vw,560px);scroll-snap-align:center;cursor:pointer}
+.tv{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:10px solid #16060c;border-radius:20px;cursor:pointer;overflow:hidden;text-align:left;color:#fff;background:var(--c);box-shadow:0 2px 0 #6b2c40 inset,0 12px 0 #16060c,0 34px 40px #000a}
+.tv svg.art{position:absolute;inset:0;width:100%;height:100%}.tv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tv .t{position:absolute;left:0;right:0;bottom:0;padding:46px 18px 14px;background:linear-gradient(transparent,#1b040bdd);font:400 clamp(18px,3vw,25px)/1.1 "Bowlby One",Impact,sans-serif}
+.tv .p{position:absolute;left:50%;top:42%;width:74px;height:74px;margin:-37px;border-radius:50%;background:var(--sun);box-shadow:0 6px 0 #b97f00,0 14px 18px #0006}.tv .p::after{content:"";position:absolute;left:29px;top:22px;border:15px solid transparent;border-left:24px solid var(--wine);border-right:0}
+.slot p{position:relative;padding:30px 12px 0;text-align:center;font-size:21px}.ctl{display:flex;gap:14px;justify-content:center;align-items:center}.ctl .btn{width:56px;padding:0;font-size:24px}.ctl span{min-width:70px;text-align:center;font-weight:800}
+dialog{border:0;padding:0;background:var(--wine);color:var(--paper);width:min(940px,94vw);border-radius:20px;overflow:hidden}dialog::backdrop{background:#16030acc}
+#screen{aspect-ratio:16/9;max-height:70vh;width:100%;background:#12030a;display:grid;place-items:center;text-align:center}#screen>video,#screen>iframe{width:100%;height:100%;max-height:70vh;border:0}#screen p{padding:24px;max-width:42ch}
+.dlg{padding:18px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}.dlg h3{flex:1 1 220px}
+</style>
+<div class="flags" aria-hidden="true"></div>
+<section class="band" id="videos"><div class="in"><h2>Assista antes de contratar</h2><p class="lead">Músicas e clipes do Forró Du HF. Passe para o lado e toque no play.</p>
+<div class="reel" id="reel" tabindex="0" aria-label="Vídeos da banda"></div>
+<div class="ctl"><button class="btn" id="prev" aria-label="Vídeo anterior">‹</button><span id="pos"></span><button class="btn" id="next" aria-label="Próximo vídeo">›</button></div></div></section>
+<style>#producoes{background:#123a7a}</style>
+<div class="flags" aria-hidden="true"></div>
+<section class="band" id="producoes"><div class="in"><h2>Produções originais</h2><p class="lead">Remixes e sets de deep house produzidos pelo HF.</p>
+<div class="reel" id="preel" tabindex="0" aria-label="Produções originais"></div>
+<div class="ctl"><button class="btn" id="pprev" aria-label="Produção anterior">‹</button><span id="ppos"></span><button class="btn" id="pnext" aria-label="Próxima produção">›</button></div></div></section>
+<dialog id="dlg" aria-labelledby="dt"><div id="screen"></div><div class="dlg"><h3 id="dt"></h3><button class="btn b2" id="share">Copiar link do vídeo</button><button class="btn" id="close">Fechar</button><a class="note" id="yt" target="_blank" rel="noopener" style="flex-basis:100%;padding:10px 0">O vídeo não abriu? Assista no YouTube</a></div></dialog>
+
+<style>
+#insta{background:var(--red)}
+.ph{flex:0 0 min(86vw,350px);scroll-snap-align:center;cursor:pointer;padding:0 4px}
+.fone{position:relative;height:662px;padding:30px 10px 14px;border-radius:40px;background:linear-gradient(100deg,#4a2b35,#16060c 12% 88%,#4a2b35);box-shadow:0 0 0 2px #6b4250,0 12px 0 #16060c,0 34px 40px #2a040caa}
+.fone::before{content:"";position:absolute;left:50%;top:11px;width:74px;height:9px;margin-left:-37px;border-radius:9px;background:#000;box-shadow:0 0 0 1px #4a2b35}
+.tela{height:100%;border-radius:22px;overflow:hidden;background:#fff;color:var(--wine);display:grid;place-items:center}.tela>*{grid-area:1/1}.tela iframe{width:100%;height:100%;border:0;background:#fff;pointer-events:none}.ph.on iframe{pointer-events:auto}
+#igreel,#tkreel{padding-top:34px;padding-bottom:52px}#tiktok{background:#7a1552}#tkreel .tela,#tkreel iframe{background:#000;color:#fff}
+</style>
+<div class="flags" aria-hidden="true"></div>
+<section class="band" id="insta"><div class="in"><h2>Direto do Instagram</h2><p class="lead">Palco, festa e bastidores. Toque no play do celular e passe para o lado para ver mais.</p>
+<div class="reel" id="igreel" tabindex="0" aria-label="Vídeos do Instagram"></div>
+<div class="ctl"><button class="btn" id="igprev" aria-label="Vídeo anterior do Instagram">‹</button><span id="igpos"></span><button class="btn" id="ignext" aria-label="Próximo vídeo do Instagram">›</button></div></div></section>
+<div class="flags" aria-hidden="true"></div>
+<section class="band" id="tiktok"><div class="in"><h2>Cantora Maya no TikTok</h2><p class="lead">Maya canta junto com HF no show. Veja ela no microfone e na festa.</p>
+<div class="reel" id="tkreel" tabindex="0" aria-label="Vídeos do TikTok"></div>
+<div class="ctl"><button class="btn" id="tkprev" aria-label="Vídeo anterior do TikTok">‹</button><span id="tkpos"></span><button class="btn" id="tknext" aria-label="Próximo vídeo do TikTok">›</button></div></div></section>
+
+<style>
+#show{background:var(--sun);color:var(--wine)}#show :focus-visible{outline-color:var(--wine)}
+.build{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 44px;margin-top:28px;align-items:start}
+.dio{position:sticky;top:76px;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 75%,#b51c3c,#5a0b22 60%,#2d0512);box-shadow:0 10px 0 #b97f00,0 26px 34px #7a4d0066}
+.dio .cv{height:min(52vh,470px);min-height:300px;touch-action:pan-y;cursor:grab}.dio canvas{display:block;width:100%;height:100%}
+.tot{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:end;justify-content:space-between;padding:14px 20px 18px;background:var(--wine);color:var(--paper)}.tot .big{font-size:clamp(32px,5vw,48px);color:var(--sun);white-space:nowrap}.tot p{font-size:15px}
+fieldset{border:0;padding:0;margin:0 0 26px}legend{font:400 21px "Bowlby One",Impact,sans-serif;padding:0;margin-bottom:12px}
+.types{display:grid;gap:14px}.opt{position:relative;cursor:pointer}.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opt>span{display:block;height:100%;padding:13px 15px;border-radius:14px;background:#fff3cf;box-shadow:0 6px 0 #d89c0c;transition:transform .12s,box-shadow .12s}.opt b{display:block;font-weight:800;line-height:1.2}.opt small{font-size:14px;line-height:1.35;display:block;margin-top:4px}
+.opt input:checked+span{background:var(--red);color:#fff;transform:translateY(4px);box-shadow:0 2px 0 var(--deep)}.opt input:focus-visible+span{outline:3px solid var(--wine);outline-offset:3px}
+.rows{display:grid;gap:10px}.rows .opt>span{display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:52px}.rows .opt strong{flex:none;white-space:nowrap;font-weight:800;font-variant-numeric:tabular-nums}
+.parte{margin-top:14px;font-weight:800}.inc{padding:0 0 0 20px;margin-bottom:26px}.inc li{margin:4px 0}.ex{background:#fff3cf;padding:10px 14px;border-radius:10px;margin-top:16px;display:inline-block;font-weight:600}
+@media(max-width:820px){.build{grid-template-columns:minmax(0,1fr)}.dio{top:60px;z-index:5;margin:0 -6px;border-radius:18px}.dio .cv{height:31vh;min-height:215px}.tot{padding:8px 16px 11px}}
+</style>
+<div class="flags" aria-hidden="true"></div>
+<section class="band" id="show"><div class="in"><h2>Monte o show e veja o preço</h2><p class="lead">É show de DJ, com HF e Maya cantando ao vivo. Escolha o tamanho da festa e o lugar.</p>
+<div class="build"><div class="dio"><div class="cv" id="dio" role="img" aria-label="Maquete em 3D do show escolhido"></div><div class="tot" aria-live="polite"><p id="sum"></p><div class="big" id="total"></div></div></div>
+<form id="cfg"><fieldset><legend>Tamanho da festa</legend><div class="types" id="types"></div></fieldset>
+<h3 style="margin-bottom:8px">O que tem no show</h3><ul class="inc" id="inc"></ul>
+<fieldset><legend>Onde é a festa</legend><div class="rows" id="places"></div><p class="parte">Transporte, estadia e alimentação a combinar.</p></fieldset>
+<fieldset><legend>O que o local já tem?</legend><div class="rows" id="extras"></div></fieldset>
+<a class="btn" style="background:var(--red);color:#fff;box-shadow:0 6px 0 var(--deep),0 14px 20px #7a4d0055;width:100%" href="#pedido">Pedir data com esse show</a></form></div></div></section>
+
+<style>
+#contratar{background:var(--teal)}.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px 60px;margin-top:30px}
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:20px}.steps li{counter-increment:s;display:grid;grid-template-columns:58px 1fr;gap:16px}.steps li::before{content:counter(s);display:grid;place-items:center;height:58px;border-radius:16px;background:var(--sun);color:var(--wine);font:400 27px "Bowlby One",Impact,sans-serif;box-shadow:0 6px 0 #b97f00;transform:perspective(200px) rotateY(-14deg)}
+.need{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px}.need dt{font-weight:800}.need dd{margin:0}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="flags" aria-hidden="true"></div>
+<section class="band" id="contratar"><div class="in"><h2>Como contratar</h2><div class="cols">
+<ol class="steps"><li><div><h3>Escolha o show</h3><p>Veja os vídeos e monte o show do tamanho da sua festa.</p></div></li><li><div><h3>Peça a data</h3><p>Preencha o pedido. A mensagem já vai pronta para o WhatsApp da banda.</p></div></li><li><div><h3>Combine os detalhes</h3><p>A banda confirma se a data está livre, o valor final e a forma de pagamento.</p></div></li><li><div><h3>Só aproveitar a festa</h3><p>A banda chega antes para montar e passar o som.</p></div></li></ol>
+<div><h3>O que o local precisa ter</h3><dl class="need" id="need"></dl></div></div></div></section>
+
+<style>
+#pedido{background:var(--red)}.req{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:760px;margin-top:26px}.req label{font-weight:600;display:grid;gap:6px;align-content:start}.req .w{grid-column:1/-1}
+.req input,.req select,.req textarea{width:100%;min-height:52px;font-size:17px;padding:12px 14px;border:0;border-radius:12px;background:var(--paper);color:var(--wine);box-shadow:inset 0 4px 0 #dcc3a3}
+.pick{background:var(--deep);border-radius:14px;padding:14px 16px}.err{color:var(--sun);font-weight:800}.req .acts{justify-content:flex-start}
+footer{background:var(--wine);padding:34px max(5vw,18px) 44px}footer .in{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}footer .big{font-size:28px;color:var(--sun)}
+@media(max-width:520px){.req{grid-template-columns:minmax(0,1fr)}.req .btn{width:100%}}
+</style>
+<div class="flags" aria-hidden="true"></div>
+<section class="band" id="pedido"><div class="in"><h2>Peça a sua data</h2>
+<form class="req" id="req" novalidate><p class="w pick" id="pick"></p>
+<label>Seu nome<input id="f-nome" autocomplete="name"></label><label>Data da festa<input id="f-data" type="date"></label>
+<label>Cidade ou comunidade<input id="f-cid"></label><label>Tipo de festa<select id="f-tipo"><option>Aniversário</option><option>Casamento</option><option>Festa de comunidade</option><option>Bar ou casa de show</option><option>Festa junina</option><option>Evento da prefeitura</option><option>Empresa</option><option>Outro</option></select></label>
+<label class="w">Algum detalhe?<textarea id="f-obs" rows="3" placeholder="Horário, quantidade de pessoas, local aberto ou coberto"></textarea></label>
+<p class="w err" id="err" role="alert" hidden></p>
+<div class="w acts"><button class="btn">Preparar mensagem</button><button class="btn b2" type="button" id="kit">Copiar link do site</button></div>
+<div class="w" id="ready" hidden><p class="pick" id="msg" style="white-space:pre-line;margin-bottom:18px"></p><div class="acts"><a class="btn" id="wa" target="_blank" rel="noopener">Abrir no WhatsApp</a><button class="btn b2" type="button" id="cpm">Copiar mensagem</button></div></div></form></div></section>
+<footer><div class="in"><div class="big">Forró Du HF</div><div class="acts"><a class="btn" href="https://wa.me/5593991930329" target="_blank" rel="noopener">WhatsApp (93) 99193-0329</a><a class="btn b2" href="https://instagram.com/eohfbb" target="_blank" rel="noopener">Instagram @eohfbb</a><a class="btn b2" href="https://youtube.com/@eohfbb" target="_blank" rel="noopener">Canal no YouTube</a></div></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ================= DADOS DA BANDA: é só trocar aqui ================= */
+const BANDA={
+ whatsapp:'5593991930329',
+ link:'https://forroduhf.pages.dev/',
+ videos:[              // youtube:'ID'.
+  {id:'1',youtube:'ewHZOV0Dm34',titulo:'Muído de Vaquejada',c:'#c9132f'},
+  {id:'2',youtube:'1WSGZVclEfo',titulo:'Tá Calor',c:'#0b7f86'},
+  {id:'3',youtube:'B6WDY8wnII4',titulo:'Piseiro pra Paredão 2026',c:'#d2610c'},
+  {id:'4',youtube:'DNpcxOZnjV4',titulo:'Brega pra Paredão',c:'#86245f'}],
+ producoes:[
+  {id:'p1',youtube:'_9VLsvy0mfY',titulo:'Se Quiser (remix)',c:'#6a1fb0'},
+  {id:'p2',youtube:'WQ3QaH_T1nc',titulo:'Foguinho (remix)',c:'#d2610c'},
+  {id:'p3',youtube:'i5XvnxlsG6Y',titulo:'É Só Telefonar (remix)',c:'#1b3fa8'},
+  {id:'p4',youtube:'MWhDI0-gJ9s',titulo:'Deep House Brazil',c:'#0b7f86'},
+  {id:'p5',youtube:'UKDIZ8y3UD8',titulo:'Deep House Ibiza',c:'#1277b8'}],
+ instagram:['DOEWX7qDjRp','DPzjM74Dks2','C6o0i99pTvo','Cx3Pg05JTEg','DWyzrysDvw9','DWmDRSfDn2-','DENIw1nxIyZ','DVeoq-njlQD','DVZf5NnDq7H'],
+ tiktok:['7398011783388155142','7526631864790945030','7672735878480940295'],
+ locais:[              // p = preço, h = horas de show
+  {n:'São José, Tabocal e Cipoal',p:450,h:3},
+  {n:'Comunidades de Mojuí dos Campos e Belterra',p:500},
+  {n:'Região garimpeira',p:1500,h:3,x:'por noite'},
+  {n:'Outro lugar',p:null}],
+ parte:'Transporte, estadia e alimentação a combinar',
+ musica:['DJ tocando piseiro, forró e brega','HF e Maya cantando ao vivo'],
+ shows:[
+  {n:'Festa pequena',s:'Aniversário, bar, festa em casa'},
+  {n:'Festa média',s:'Casamento, clube, festa de comunidade'},
+  {n:'Festa grande',s:'Praça, festival, evento aberto'}],
+ extras:[{id:'som',n:'Já tem som no local'},{id:'luz',n:'Já tem iluminação'},{id:'palco',n:'Já tem palco'}],
+ local:[['Energia','Tomada perto do palco, 110 ou 220 volts'],['Espaço','Lugar plano e coberto para a mesa de DJ e as caixas'],['Acesso','Entrada para o carro com os equipamentos'],['Horário','Local liberado antes, para montar e passar o som'],['Apoio','Água e um lugar para a banda se arrumar']]};
+</script>
+<script>{
+const $=s=>document.querySelector(s),B=BANDA,money=v=>'R$ '+v.toLocaleString('pt-BR'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const st={show:1,local:0,ex:new Set()};
+document.querySelectorAll('.flags').forEach((f,k)=>f.innerHTML=Array.from({length:150},(_,i)=>`<i style="--k:${k==4?'#c9132f':'#ffc629'};height:${5+7*Math.round(2.5+1.6*Math.sin(i*.55+k)+1.1*Math.sin(i*1.9))}px"></i>`).join(''));
+const copy=async(b,txt)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);let ok=1;try{await navigator.clipboard.writeText(txt)}catch(e){const a=document.createElement('textarea');a.value=txt;b.after(a);a.select();try{ok=document.execCommand('copy')}catch(e){ok=0}a.remove()}b.textContent=ok?'Copiado':'Não deu para copiar';setTimeout(()=>b.textContent=o,1800)};
+const base=()=>B.link||location.href.split('#')[0];
+
+/* vídeos */
+let openV=null;
+const art=(c,i)=>`<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g${i}" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>${[40,120,200,280].map((x,j)=>`<path d="M${x} -5L${x-50+(j*37+i*29)%70} 170h62z" fill="url(#g${i})" opacity=".45"/>`).join('')}<path d="M0 158h320v50H0z" fill="#1b040b" opacity=".55"/>${Array.from({length:17},(_,j)=>{const x=j*20+(j*7+i*5)%9,y=160+(j*13+i*7)%16;return`<g fill="#1b040b"><circle cx="${x}" cy="${y}" r="8"/><path d="M${x-13} ${y+44}q0-34 13-34t13 34z"/>${j%3==i%3?`<path d="M${x+7} ${y+16}L${x+15} ${y-20}" stroke="#1b040b" stroke-width="5" stroke-linecap="round"/>`:''}</g>`}).join('')}</svg>`;
+const telao=(id,lista,g0)=>{const reel=$(`#${id}reel`);reel.innerHTML=lista.map((v,i)=>{v.t=v.titulo||'Vídeo '+(i+1);return`<div class="slot"><button class="tv" style="--c:${v.c}" data-i="${i}" aria-label="Assistir ${v.t}">${art(v.c,i+g0)}<img src="https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg" alt="" onerror="this.remove()"><span class="p"></span></button><p class="big">${v.t}</p></div>`}).join('');
+const slots=[...reel.children];let cur=0;
+const flow=()=>{const m=reel.scrollLeft+reel.clientWidth/2;let bd=1e9;slots.forEach((s,i)=>{const d=(s.getBoundingClientRect().left-reel.getBoundingClientRect().left+reel.scrollLeft+s.offsetWidth/2-m)/s.offsetWidth,k=Math.abs(d)<.02?0:Math.max(-1.5,Math.min(1.5,d));s.firstChild.style.transform=!k?'none':`rotateY(${-k*42}deg) translateZ(${-Math.abs(k)*130}px)`;s.lastChild.style.opacity=Math.max(0,1-Math.abs(k)*1.6).toFixed(2);if(Math.abs(d)<bd){bd=Math.abs(d);cur=i}});$(`#${id}pos`).textContent=`${cur+1} de ${slots.length}`};
+const goV=i=>{const s=slots[Math.max(0,Math.min(slots.length-1,i))];reel.scrollTo({left:s.offsetLeft-reel.offsetLeft+s.offsetWidth/2-reel.clientWidth/2,behavior:calm?'auto':'smooth'})};
+slots.forEach(s=>{s.style.perspective='1000px'});reel.addEventListener('scroll',flow,{passive:true});const rr=new ResizeObserver(()=>{reel.style.paddingInline=Math.max(0,(reel.clientWidth-slots[0].offsetWidth)/2)+'px';flow()});rr.observe(reel);
+$(`#${id}prev`).onclick=()=>goV(cur-1);$(`#${id}next`).onclick=()=>goV(cur+1);reel.onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();goV(cur+(e.key=='ArrowRight'?1:-1))}};
+reel.onclick=e=>{const b=e.target.closest('.slot');if(!b)return;const i=slots.indexOf(b);if(i!=cur)goV(i);else openVid(lista[i])};flow();return goV};
+const dlg=$('#dlg'),scr=$('#screen');
+const openVid=v=>{openV=v;$('#dt').textContent=v.t;scr.textContent='';stopSong();igStop();
+ const f=document.createElement('iframe');f.allow='autoplay; fullscreen; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=v.t;f.src=`https://www.youtube.com/embed/${v.youtube}?autoplay=1&playsinline=1&rel=0&origin=${encodeURIComponent(location.origin)}`;$('#yt').href='https://youtu.be/'+v.youtube;scr.append(f);
+ if(!dlg.open)dlg.showModal()};
+const gV=telao('',B.videos,0),gP=telao('p',B.producoes,10);
+$('#close').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target==dlg)dlg.close()};dlg.onclose=()=>scr.textContent='';
+$('#share').onclick=e=>copy(e.target,base()+'#video-'+openV.id);
+const fromHash=()=>{for(const[l,g,q]of[[B.videos,gV,'#videos'],[B.producoes,gP,'#producoes']]){const i=l.findIndex(v=>'#video-'+v.id==location.hash);if(i>=0){$(q).scrollIntoView();g(i);openVid(l[i])}}};
+
+/* instagram e tiktok */
+const fones=(id,nome,lista,url)=>{const ig=$(`#${id}reel`);ig.innerHTML=lista.map((c,i)=>`<div class="ph"><div class="fone"><div class="tela"><span>Carregando vídeo</span></div></div></div>`).join('');
+const phs=[...ig.children];let ic=0,near=false,played=-1;
+const igLoad=()=>{if(near)for(const i of[ic,ic+1,ic-1]){const t=phs[i]&&phs[i].querySelector('.tela');if(t&&!t.querySelector('iframe')){const f=document.createElement('iframe');f.title=`Vídeo ${i+1} do ${nome}`;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.scrolling='no';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;f.src=url(lista[i]);t.append(f)}}};
+const igStop=()=>{if(played<0)return;const f=phs[played].querySelector('iframe');played=-1;if(f)f.remove();igLoad()};
+const igFlow=()=>{const m=ig.scrollLeft+ig.clientWidth/2;let bd=1e9,n=0;phs.forEach((s,i)=>{const d=(s.offsetLeft-ig.offsetLeft+s.offsetWidth/2-m)/s.offsetWidth,k=Math.abs(d)<.03?0:Math.max(-1.6,Math.min(1.6,d));s.firstChild.style.transform=k?`perspective(1100px) rotateY(${-k*38}deg) translateZ(${-Math.abs(k)*110}px)`:'none';if(Math.abs(d)<bd){bd=Math.abs(d);n=i}});ic=n;phs.forEach((s,i)=>s.classList.toggle('on',i==n));$('#'+id+'pos').textContent=`${n+1} de ${phs.length}`;if(played>=0&&played!=n)igStop();igLoad()};
+const igGo=i=>{const s=phs[Math.max(0,Math.min(phs.length-1,i))];ig.scrollTo({left:s.offsetLeft-ig.offsetLeft+s.offsetWidth/2-ig.clientWidth/2,behavior:calm?'auto':'smooth'})};
+ig.addEventListener('scroll',igFlow,{passive:true});const igr=new ResizeObserver(()=>{ig.style.paddingInline=Math.max(0,(ig.clientWidth-phs[0].offsetWidth)/2)+'px';igFlow()});igr.observe(ig);
+const igo=new IntersectionObserver(x=>{if(x[0].isIntersecting){near=true;igLoad();igo.disconnect()}},{rootMargin:'500px'});igo.observe(ig);
+$('#'+id+'prev').onclick=()=>igGo(ic-1);$('#'+id+'next').onclick=()=>igGo(ic+1);ig.onclick=e=>{const b=e.target.closest('.ph');if(b)igGo(phs.indexOf(b))};ig.onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();igGo(ic+(e.key=='ArrowRight'?1:-1))}};
+igStop.toque=f=>{const i=phs.findIndex(p=>p.contains(f));if(i>=0)played=i;return i>=0};
+return igStop};
+const todos=[];todos.push(fones('ig','Instagram',B.instagram,c=>`https://www.instagram.com/reel/${c}/embed/`),fones('tk','TikTok',B.tiktok,c=>`https://www.tiktok.com/player/v1/${c}?rel=0`));const igStop=()=>todos.forEach(f=>f());
+let ult=null;setInterval(()=>{const a=document.activeElement;if(a==ult)return;ult=a;if(a&&a.tagName=='IFRAME'&&!scr.contains(a)){todos.forEach(f=>{if(!f.toque(a))f()});if(song)stopSong()}},300);
+
+/* preço */
+const L=()=>B.locais[st.local],price=()=>L().p,det=l=>[l.x,l.h&&l.h+' horas de show'].filter(Boolean).join(', ');
+$('#types').innerHTML=B.shows.map((s,i)=>`<label class="opt"><input type="radio" name="show" value="${i}" ${i==st.show?'checked':''}><span><b>${s.n}</b><small>${s.s}</small></span></label>`).join('');
+$('#places').innerHTML=B.locais.map((l,i)=>`<label class="opt"><input type="radio" name="local" value="${i}" ${i==st.local?'checked':''}><span><span>${l.n}${det(l)?`<small>${det(l)[0].toUpperCase()+det(l).slice(1)}</small>`:''}</span><strong>${l.p==null?'A combinar':money(l.p)}</strong></span></label>`).join('');
+$('#extras').innerHTML=B.extras.map(e=>`<label class="opt"><input type="checkbox" name="ex" value="${e.id}"><span>${e.n}</span></label>`).join('');
+$('#need').innerHTML=B.local.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+let setShow=()=>{};
+const paint=()=>{const s=B.shows[st.show],p=price();$('#inc').innerHTML=B.musica.map(x=>`<li>${x}</li>`).join('');
+ $('#total').textContent=p==null?'A combinar':money(p);$('#sum').innerHTML=`<b>${L().n}</b><br>${[s.n,L().h&&L().h+' horas de show'].filter(Boolean).join(', ')}`;
+ $('#pick').textContent=`Show escolhido: ${s.n}, ${L().n}, ${p==null?'valor a combinar':money(p)+(L().h?' por '+L().h+' horas':'')}. ${B.parte}.`;$('#ready').hidden=true;setShow(st.show)};
+$('#cfg').onchange=e=>{const t=e.target;if(t.name=='show')st.show=+t.value;if(t.name=='local')st.local=+t.value;if(t.name=='ex')t.checked?st.ex.add(t.value):st.ex.delete(t.value);paint()};
+$('#cfg').onsubmit=e=>e.preventDefault();
+const td=new Date();$('#f-data').min=`${td.getFullYear()}-${String(td.getMonth()+1).padStart(2,'0')}-${String(td.getDate()).padStart(2,'0')}`;
+$('#req').oninput=()=>{$('#ready').hidden=true};
+$('#req').onsubmit=e=>{e.preventDefault();const n=$('#f-nome').value.trim(),d=$('#f-data').value,c=$('#f-cid').value.trim(),er=$('#err'),miss=[!n&&'seu nome',!d&&'a data da festa',!c&&'a cidade'].filter(Boolean);
+ er.hidden=!miss.length;if(miss.length){er.textContent='Falta preencher '+miss.join(', ').replace(/, ([^,]*)$/,' e $1')+'.';$(!n?'#f-nome':!d?'#f-data':'#f-cid').focus();return}
+ const s=B.shows[st.show],p=price(),x=B.extras.filter(x=>st.ex.has(x.id)).map(x=>x.n),o=$('#f-obs').value.trim();
+ const m=[`Olá, Forró Du HF! Quero contratar um show.`,`Nome: ${n}`,`Data: ${d.split('-').reverse().join('/')}`,`Cidade: ${c}`,`Festa: ${$('#f-tipo').value}`,`Tamanho: ${s.n}`,`Região: ${L().n}`,x.length?x.join(', '):'Som, luz e palco: a combinar',p==null?'Qual é o valor?':`Valor no site: ${money(p)}${L().h?' ('+L().h+' horas)':''}`,B.parte,o&&`Detalhes: ${o}`].filter(Boolean).join('\n');
+ $('#msg').textContent=m;$('#wa').href=`https://wa.me/${B.whatsapp}?text=${encodeURIComponent(m)}`;$('#ready').hidden=false;$('#ready').scrollIntoView({block:'nearest'})};
+$('#cpm').onclick=e=>copy(e.target,$('#msg').textContent);$('#kit').onclick=e=>copy(e.target,base());
+
+/* som */
+let ac,out,nb;const hit={deck:0,caixa:0,mic:0};
+const audio=()=>{if(!ac){ac=new(window.AudioContext||webkitAudioContext)();out=ac.createDynamicsCompressor();const g=ac.createGain();g.gain.value=.75;out.connect(g).connect(ac.destination);nb=ac.createBuffer(1,ac.sampleRate*.3,ac.sampleRate);const d=nb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}ac.resume()};
+const env=(t,v,d,a=.003)=>{const g=ac.createGain();g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+d);g.connect(out);return g};
+const osc=(ty,f,t,d,g)=>{const o=ac.createOscillator();o.type=ty;o.frequency.setValueAtTime(f,t);o.connect(g);o.start(t);o.stop(t+d);return o};
+const kick=(t,v=.95)=>{osc('sine',150,t,.4,env(t,v,.36)).frequency.exponentialRampToValueAtTime(46,t+.1)};
+const noise=(t,f,v,d,ty='highpass')=>{const n=ac.createBufferSource(),q=ac.createBiquadFilter();n.buffer=nb;q.type=ty;q.frequency.value=f;n.connect(q).connect(env(t,v,d));n.start(t)};
+const snare=t=>{noise(t,1500,.36,.13);osc('triangle',210,t,.1,env(t,.28,.09))};
+const lead=(m,t,d,v=.075)=>{const f=440*2**((m-69)/12),lp=ac.createBiquadFilter(),g=ac.createGain();lp.type='lowpass';lp.frequency.value=3200;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.setValueAtTime(v,t+d*.7);g.gain.linearRampToValueAtTime(0,t+d);lp.connect(g).connect(out);osc('square',f,t,d+.02,lp);osc('sawtooth',f,t,d+.02,lp).detune.value=9};
+const scratch=t=>{const n=ac.createBufferSource(),q=ac.createBiquadFilter();n.buffer=nb;n.loop=true;q.type='bandpass';q.Q.value=5;q.frequency.setValueAtTime(500,t);[2600,700,3000,500].forEach((f,i)=>q.frequency.exponentialRampToValueAtTime(f,t+.09*(i+1)));n.connect(q).connect(env(t,1.1,.42));n.start(t);n.stop(t+.42)};
+const ping=(k,t=0)=>setTimeout(()=>hit[k]=1,t*1000);
+const tap=k=>{audio();const t=ac.currentTime+.01;ping(k);if(k=='deck')scratch(t);if(k=='caixa'){kick(t);kick(t+.2,.7);snare(t+.3)}if(k=='mic')[0,.16,.32].forEach((d,i)=>[69,73,76].forEach(m=>lead(m,t+d,i==2?.5:.12,.05)))};
+let song=0;const ENV='00009343911174524023921194417220468534013931233301950075114500781436056743343599223335334568308950595047324843265556302830482249341633364136517850664345414323234467573356435522343320143532491147015767053129433600461155125631461147107543830082216200621062107320729744932829230805660713062301290426014300240847063406340426042605350723699479529842827293629351936172628161636273406654832152418121712171306110624460107130701070108010900060345100612160005000600060008043700061325300660454073206317620932382321011931083007302830052025200210536121802390449018701740339003911182034473468348822993288129910882289007944981079318901841182118310722462006322630082107100920082149200921191019102900382079255509466965354434433213431279522853194319332742226503651573376331751193448342345225625294732673266035616653632490147492466427544333413233423145459323437642530173206510531063409101631161015212500260034332700341133103321221023002122228121523152206221520042015412731242116222532253313332634275419342834295425442744264518551744174438698679555935541366001600260056014602960181000000010003214571367998645942394272655164425350944011900070214082407230714081702020002042549321612211119471252137423511351044203210197011001110021052001000000027401000000001100720020002000420010050001022944061716241935151700490209029321191009024626124502360255854194319443993284243236125487326443005833474369411742975266116400787415740396045215430421220022552267116610662455011001100269011011110010116511000100006200204511020003560100000000110000003400000012000000000033012100000000259702670527003616150000000009660533062502051744491208126855993293009323964385648432549935334511431223113210410035123300310022133210210022001299114310210031002035213932566535345533664256258029710267996445643355433174400030005637243326423443254316332723358914342301560137448833163376664632482343085923392239111888052403000100033301440146024603100200010002430210010001990034000001000041011102000134021000000000001000110110008810171117111700040001000500050005000400041115046825559633967596939952878286728941892385728676857486529222731265127420753265227431542073107443755374328432654364126300630062007520652066106400620141334092329042404311332343173213400340003171319342343432321040343074499828551738152809390929013511451144042214220325122602270228032803160317014500320034115310431043122310111001200124172206220621173226131423161216121422162215211542135000537950514042520122377226633584116537553539372174016242007884307620652286195909360617091607041804360309241844420252019192410081008545527540736072533142107002420860536100510052537163816392754365826480539063414280417110611051026102325361115000520180373056325313226210400172084434440096010935395801530969095825880579047701420441089502954195318540863749032337561158146943006398315421532152422242236225406520956054314562136312711262977175606570738110922092127549435963394347433872479112318840653166744985126011601063966067206401980477094609250927082518222922181148112610361038005500550033001200230013021503220022001463137211421041207410431310144302531312130226131403240323532232120113111363120122011244225311621243135312110124264702671224122402760186117696863465746373635242137753534331522141110002000000211014500140015005402550194028000000000000001019998921962493466477099766357958962177464541347533542174139415441683167303991334211522253952356332942263226235623241333142213221358926243512311136113512250233182823261216121541125115261105175914321422194218311521242124215311551042006000500070017489521250015002481362025001597203810161034114610171175104470635162222111891546143705261526064515410511363415230601033696100600060006000500060003730093009301810863287527851558784429510840098317620452064103400152103061426041605270545018901531114100005311522041392949163705274219424754566355859362146213211464356383438322622262446321231932051105122872124316230923193407233134217693446234713362342003840335120692122300321242932251124112413292218112801260137112601356836114401340034104100410065218421730172067842753269416722576956326216547569236742763266326721687366527643713661256499678366536653675464846285559303710371035103310430132011102021300150334023900190019027904892368169602200001000729972117211622272117201832243412251123103210320032003200311000200020402000300030421043105110412041101000001041003100202022201310211044101420022001203120212021202110202020202210122020103110143015401440144013301220379021302120102000100000112991171004000300020001000388993104110112246534421311179767100300014994531431141228511520021003598442132015678931041113201310121592322794471013011039945313211313295105000100026992421220136669200300000214820220021007965710030001100110010001132941041100010189814211211487692002000003436421511130177555200110005992521130123339411410012011201112403324976920030010136373224111301883461001000069925212311244493004000000029962511231157879200200020002000200010008844610010110693331021102354930040000000496223002100688681003010015255213110301187336100300021772221210124749300400000004684331132017786810030000255553133113211872261002000299844213311456493105211002300131024002420032003202921492239115910140000000000000000',pb=$('#play'),au=$('#set'),som=$('#som'),sk=$('#seek'),mini=$('#mini'),vu=$('.vu');
+vu.innerHTML='<i></i>'.repeat(20);const barras=[...vu.children],banda=(b,t)=>+(ENV[(t*15|0)*4+b]||0)/9,mmss=t=>(t/60|0)+':'+String(t%60|0).padStart(2,'0');let visto=true;
+const ui=()=>{som.classList.toggle('on',!!song);pb.setAttribute('aria-pressed',song?'true':'false');$('#ptxt').textContent=song?'Tocando o set do HF':au.currentTime>0&&!au.ended?'Toca aqui pra continuar':'Toca aqui pra ouvir minhas produções';mini.hidden=!song||visto;mini.style.display=mini.hidden?'none':''};
+function startSong(){igStop();song=1;som.classList.add('ja');$('#fim').hidden=true;ui();au.play().catch(e=>{if(e.name=='AbortError')return;song=0;ui();$('#ptxt').textContent='O som não abriu. Toque de novo'})}
+function stopSong(){if(!song)return;song=0;au.pause();ui()}
+pb.onclick=()=>song?stopSong():startSong();mini.onclick=stopSong;au.onpause=()=>{if(song&&!au.ended){song=0;ui()}};au.onplaying=()=>{if(!song){song=1;ui()}};
+au.onended=()=>{song=0;au.currentTime=0;$('#fim').hidden=false;ui()};au.ontimeupdate=()=>{$('#t0').textContent=mmss(au.currentTime);if(document.activeElement!=sk||song)sk.value=au.currentTime};sk.oninput=()=>{au.currentTime=+sk.value;$('#t0').textContent=mmss(+sk.value)};
+if('mediaSession'in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:'Set brega remix',artist:'Forró Du HF'});
+const vio=new IntersectionObserver(x=>{visto=x[0].isIntersecting;ui()});vio.observe(pb);
+const batida=()=>{requestAnimationFrame(batida);if(!song||au.paused)return;const t=au.currentTime;hit.caixa=banda(0,t);if(!calm&&visto)barras.forEach((b,i)=>{const q=i/5|0,v=banda(q,t-(i%5)*.035);b.style.transform=`scaleY(${.1+.9*v*(.65+.35*Math.sin(i*2.1+t*9))})`})};batida();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSong()});ui();
+paint();fromHash();addEventListener('hashchange',fromHash);
+
+/* ============ 3D ============ */
+const T=window.THREE;
+try{ if(!T)throw 0;
+const std=(c,r=.5,m=0,x={})=>new T.MeshStandardMaterial({color:new T.Color(c).convertSRGBToLinear(),roughness:r,metalness:m,...x});
+const M={red:std('#c3102c',.18,.25),redD:std('#6f0819',.4),gold:std('#e9b13a',.25,.95),chrome:std('#eef2f6',.12,1),white:std('#fff4df',.35),black:std('#1a1014',.35),wood:std('#a8571f',.5),woodD:std('#6b2f12',.6),skin:std('#fbeed2',.7),rope:std('#f3dfae',.9),teal:std('#12a3a8',.4),sun:std('#ffc629',.4),leather:std('#8a4a1e',.6),bulb:new T.MeshBasicMaterial({color:'#ffe9a8'})};
+const mesh=(g,m,x=0,y=0,z=0,p)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p&&p.add(o);return o};
+const box=(w,h,d)=>new T.BoxGeometry(w,h,d),cyl=(a,b,h,n=32,o=false)=>new T.CylinderGeometry(a,b,h,n,1,o),sph=(r,n=20)=>new T.SphereGeometry(r,n,n*.7|0);
+const rbox=(w,h,d,r=.12)=>{const s=new T.Shape(),x=w/2-.04,y=h/2-.04;s.moveTo(-x+r,-y);s.lineTo(x-r,-y);s.quadraticCurveTo(x,-y,x,-y+r);s.lineTo(x,y-r);s.quadraticCurveTo(x,y,x-r,y);s.lineTo(-x+r,y);s.quadraticCurveTo(-x,y,-x,y-r);s.lineTo(-x,-y+r);s.quadraticCurveTo(-x,-y,-x+r,-y);const g=new T.ExtrudeGeometry(s,{depth:d-.08,bevelSize:.04,bevelThickness:.04,bevelSegments:3,curveSegments:6});g.translate(0,0,-d/2+.04);return g};
+const rod=(a,b,r,m,p)=>{const d=new T.Vector3().subVectors(b,a),o=mesh(cyl(r,r,d.length(),8),m,0,0,0,p);o.position.copy(a).addScaledVector(d,.5);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());return o};
+const V=(x,y,z)=>new T.Vector3(x,y,z);
+const label=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=4;const d=()=>{x.clearRect(0,0,w,h);f(x,w,h);t.needsUpdate=true};d();document.fonts&&document.fonts.load('40px "Bowlby One"').then(d).catch(()=>{});return t};
+
+function mic(){const g=new T.Group();mesh(cyl(.36,.4,.07),M.black,0,.035,0,g);mesh(cyl(.03,.03,2.3,12),M.chrome,0,1.2,0,g);const h=new T.Group();h.position.y=2.35;h.rotation.x=1.0;mesh(cyl(.085,.055,.5,20),M.black,0,0,0,h);mesh(cyl(.1,.1,.05,20),M.gold,0,.26,0,h);mesh(sph(.15),M.chrome,0,.38,0,h);g.add(h);return g}
+const HFt=label(1024,360,(x,w,h)=>{x.textAlign='center';x.textBaseline='middle';x.fillStyle='#ffc629';x.font='92px "Bowlby One",Impact';x.fillText('FORRÓ DU',w/2,70);x.fillStyle='#ffffff';x.font='235px "Bowlby One",Impact';x.fillText('HF',w/2,236)});
+const glow=c=>new T.MeshBasicMaterial({color:new T.Color(c),toneMapped:false});
+function mesa(){const g=new T.Group(),D=new T.Group();mesh(rbox(3.3,1.15,1.1,.08),M.black,0,.58,0,g);for(const[y]of[[.06],[1.1]])mesh(box(3.2,.045,.03),glow('#ff3b4e'),0,y,.56,g);for(const x of[-1.6,1.6])mesh(box(.045,1.08,.03),glow('#ff3b4e'),x,.58,.56,g);const l=mesh(new T.PlaneGeometry(2.5,.88),new T.MeshBasicMaterial({map:HFt,transparent:true,toneMapped:false}),0,.58,.565,g);l.castShadow=false;
+ D.position.set(0,1.2,.02);D.rotation.x=.2;g.add(D);mesh(rbox(2.7,.14,.98,.05),std('#33272d',.3,.6),0,.06,0,D);g.disc=[];for(const x of[-.88,.88]){const d=new T.Group();d.position.set(x,.15,.02);D.add(d);mesh(cyl(.39,.41,.07,48),M.chrome,0,0,0,d);mesh(cyl(.34,.34,.02,48),M.black,0,.045,0,d);mesh(cyl(.12,.12,.02,32),glow('#ffc629'),0,.06,0,d);mesh(box(.05,.015,.2),M.white,0,.06,.22,d);g.disc.push(d)}
+ const C=['#ff3b4e','#35d6d8','#ffc629','#7dff6a'];g.pads=[];for(const sx of[-1,1])for(let i=0;i<4;i++)g.pads.push(mesh(box(.13,.03,.07),glow(C[i]),sx*.88-.24+i*.16,.14,.43,D));
+ for(let i=0;i<4;i++){const x=-.27+i*.18;mesh(box(.02,.01,.3),M.black,x,.135,.28,D);mesh(box(.1,.07,.06),M.white,x,.17,.2+(i*37%5)*.04,D);for(let j=0;j<3;j++)mesh(cyl(.04,.045,.07,14),j?M.chrome:M.red,x,.16,-.36+j*.14,D)}
+ const L=new T.Group();L.position.set(0,1.62,-.62);L.rotation.x=-.18;mesh(rbox(1.15,.74,.05,.05),M.chrome,0,.15,0,L);g.add(L);g.lap=L;mesh(box(1.1,.04,.5),M.chrome,0,1.3,-.5,g);return g}
+function caixa(n=1){const g=new T.Group();g.cones=[];for(let i=0;i<n;i++){const y=.62+i*1.26;mesh(rbox(1.2,1.22,.95,.06),i%2?M.red:M.black,0,y,0,g);for(const[cx,cy,r]of[[0,-.14,.4],[-.3,.42,.12],[.3,.42,.12]]){const o=mesh(new T.TorusGeometry(r,.035,10,36),M.chrome,cx,y+cy,.48,g);const c=new T.Group();c.position.set(cx,y+cy,.46);g.add(c);const k=mesh(cyl(r*.94,r*.45,.1,32,true),std(i%2?'#2a1118':'#c3102c',.45,.1,{side:T.DoubleSide}),0,0,0,c);k.rotation.x=Math.PI/2;const b=mesh(sph(r*.46,20),M.gold,0,0,-.03,c);b.scale.z=.55;if(r>.3)g.cones.push(c)}for(const x of[-.57,.57])for(const yy of[-.58,.58])mesh(sph(.06,8),M.chrome,x,y+yy,.44,g)}return g}
+function view(el,fov,cam,look,fit){const r=new T.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.15;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;el.append(r.domElement);
+ const s=new T.Scene(),c=new T.PerspectiveCamera(fov,1,.1,80),e=new T.Scene();e.background=new T.Color('#3a0a16');for(const[x,y,z,w,h,k,i]of[[0,6,0,7,7,'#fff0d0',5],[-7,2,3,2,6,'#ffb060',5],[7,2,3,2,6,'#ffffff',4],[0,1,8,8,2,'#ff8060',1.6]]){const m=new T.Mesh(box(w,h,w),new T.MeshBasicMaterial({color:new T.Color(k).multiplyScalar(i)}));m.position.set(x,y,z);m.scale.set(1,y>5?.02:1,y>5?1:.05);e.add(m)}const pm=new T.PMREMGenerator(r);s.environment=pm.fromScene(e,.03).texture;
+ const k=new T.DirectionalLight('#fff0d8',2.1);k.position.set(4,8,7);k.castShadow=true;k.shadow.mapSize.set(1024,1024);Object.assign(k.shadow.camera,{left:-8,right:8,top:8,bottom:-8});k.shadow.bias=-.0006;k.shadow.normalBias=.03;s.add(k);
+ const root=new T.Group();s.add(root);let ry=0,vy=0,tg=0,px=0,dn=0,mv=0,vis=1;const size=()=>{const w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;r.setSize(w,h,false);c.aspect=w/h;const d=Math.max(1,fit/c.aspect);c.position.set(cam[0],look[1]+(cam[1]-look[1])*d,cam[2]*d);c.lookAt(...look);c.updateProjectionMatrix()};const ro=new ResizeObserver(size);ro.observe(el);size();
+ const io=new IntersectionObserver(x=>vis=x[0].isIntersecting);io.observe(el);
+ el.onpointerdown=x=>{dn=1;mv=0;px=x.clientX};addEventListener('pointermove',x=>{if(!dn)return;const d=x.clientX-px;px=x.clientX;mv+=Math.abs(d);tg+=d*.008});addEventListener('pointerup',()=>dn=0);addEventListener('pointercancel',()=>dn=0);
+ const o={s,c,r,root,el,upd:()=>{},tap:()=>{},free:0};el.onclick=x=>{if(mv>8)return;const b=el.getBoundingClientRect(),q=new T.Raycaster();q.setFromCamera({x:(x.clientX-b.left)/b.width*2-1,y:1-(x.clientY-b.top)/b.height*2},c);o.tap(q)};
+ let last=0;r.setAnimationLoop(t=>{if(!vis||document.hidden)return;t/=1000;const dt=Math.min(.05,t-last);last=t;if(!dn&&!o.free)tg*=1-dt*.7;ry+=(tg-ry)*Math.min(1,dt*9);root.rotation.y=ry+(calm?0:Math.sin(t*.4)*.12);o.upd(t,dt);r.render(s,c)});return o}
+
+/* palco da abertura */
+const H=view($('#stage'),32,[0,3.5,13.2],[0,1.95,0],1.2),hr=H.root;
+const pal=(r,p)=>{mesh(cyl(r,r+.08,.34,72),std('#2b0f19',.22,.5),0,-.17,0,p);const a=mesh(new T.TorusGeometry(r+.07,.045,8,90),glow('#ffc629'),0,-.06,0,p),b=mesh(new T.TorusGeometry(r+.1,.035,8,90),glow('#ff3b4e'),0,-.28,0,p);a.rotation.x=b.rotation.x=Math.PI/2};
+pal(3.7,hr);const ms=mesa();ms.position.set(0,0,.75);ms.scale.setScalar(1.08);hr.add(ms);
+const cxs=[];for(const[x,z,n,q]of[[-2.6,-.35,3,.28],[2.6,-.35,3,-.28],[-1.25,-1.5,3,.1],[1.25,-1.5,3,-.1],[0,-1.7,3,0]]){const c=caixa(n);c.position.set(x,0,z);c.rotation.y=q;hr.add(c);cxs.push(c)}
+const mc=mic();mc.position.set(-2.0,0,2.0);mc.rotation.y=2.5;mc.scale.setScalar(1.05);hr.add(mc);
+const cg=new T.Group();hr.add(cg);cxs.forEach(c=>cg.add(c));const bm=[];['#ffc629','#35d6d8','#ff5a6a','#ffffff'].forEach((c,i)=>{const g=new T.Group(),q=cyl(.06,.7,5,24,true);q.translate(0,-2.5,0);g.add(new T.Mesh(q,new T.MeshBasicMaterial({color:c,transparent:true,opacity:.13,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide})));g.position.set(-2.4+i*1.6,5.2,-.9);hr.add(g);bm.push(g)});
+const parts={deck:ms,caixa:cg,mic:mc};H.tap=q=>{let b=null,d=1e9;for(const k in parts){const h=q.intersectObject(parts[k],true)[0];if(h&&h.distance<d){d=h.distance;b=k}}b&&tap(b)};
+H.upd=(t,dt)=>{const k=hit;for(const n in k)k[n]=Math.max(0,k[n]-dt*4);ms.disc.forEach((d,i)=>d.rotation.y-=dt*(song?5:calm?0:.9)-(k.deck>0?Math.sin(t*32)*dt*16:0));cxs.forEach(c=>c.cones.forEach(o=>o.position.z=.46+k.caixa*.17));cg.scale.setScalar(1+k.caixa*.02);mc.rotation.z=k.mic*Math.sin(t*26)*.1;ms.pads.forEach((p,i)=>p.visible=calm||(song?(i*3+Math.floor(t*10))%4!=0:(i+Math.floor(t*2))%4!=0));bm.forEach((b,i)=>{b.rotation.z=calm?(i-1.5)*.15:Math.sin(t*(song?2.2:.7)+i*1.4)*.45})};
+
+/* maquete do show */
+const D=view($('#dio'),30,[0,5.6,15.5],[0,1.75,0],1.45),dr=D.root,items=[];
+const add=(o,f,t,s=1)=>{dr.add(o);o.scale.setScalar(.001);items.push({o,s,k:0,on:n=>n>=f&&n<=t});return o};
+const floor=(r,f,t)=>{const g=new T.Group();pal(r,g);return add(g,f,t)};floor(2.7,0,0);floor(3.7,1,1);floor(5,2,2);
+const danc=[];const put=(o,x,y,z,r=0)=>{o.position.set(x,y,z);o.rotation.y=r;return o};
+const dj=()=>{const g=new T.Group(),b=std('#ffc629',.6),sk=std('#a5673f',.7);for(const x of[-.12,.12])mesh(cyl(.09,.08,.6,12),M.black,x,.3,0,g);mesh(cyl(.2,.25,.72,18),b,0,.92,0,g);mesh(sph(.2),b,0,1.25,0,g);mesh(sph(.21),sk,0,1.62,0,g);mesh(new T.SphereGeometry(.225,24,12,0,6.3,0,1.45),M.red,0,1.65,0,g);mesh(box(.3,.03,.22),M.red,0,1.68,.27,g);const h=mesh(new T.TorusGeometry(.23,.025,8,30,Math.PI),M.black,0,1.64,0,g);for(const s of[-1,1]){const e=mesh(cyl(.085,.085,.07,16),M.black,s*.23,1.62,0,g);e.rotation.z=Math.PI/2}rod(V(.22,1.22,0),V(.34,.98,.4),.065,b,g);rod(V(-.22,1.22,0),V(-.34,1.2,.28),.065,b,g);rod(V(-.34,1.2,.28),V(-.1,1.47,.31),.055,sk,g);rod(V(-.12,1.42,.33),V(-.05,1.55,.3),.035,M.black,g);mesh(sph(.06,12),M.chrome,-.04,1.57,.29,g);danc.push(g);return g};
+const cantora=()=>{const g=new T.Group(),top=std('#e8ecf2',.25,.7),sk=std('#b97a50',.7),hr=std('#e0b25a',.55),sa=std('#e2243a',.5);for(const x of[-.1,.1]){mesh(cyl(.065,.05,.6,12),sk,x,.32,0,g);mesh(box(.11,.1,.2),M.white,x,.05,.03,g)}mesh(cyl(.15,.33,.42,24),sa,0,.72,0,g);mesh(cyl(.17,.14,.34,20),top,0,1.06,0,g);mesh(sph(.17),top,0,1.2,0,g);mesh(cyl(.06,.07,.12,12),sk,0,1.38,0,g);mesh(sph(.2,24),sk,0,1.58,0,g);const c=mesh(sph(.235,24),hr,0,1.63,-.055,g);c.scale.set(1,1,.92);const b=mesh(new T.CylinderGeometry(.2,.25,.74,20),hr,0,1.27,-.17,g);b.scale.z=.5;for(const q of[-1,1])mesh(cyl(.055,.04,.5,10),hr,q*.2,1.4,.02,g);
+ rod(V(-.18,1.24,0),V(-.36,1.2,.24),.05,sk,g);rod(V(-.36,1.2,.24),V(-.12,1.44,.34),.045,sk,g);mesh(sph(.06,12),sk,-.12,1.44,.34,g);rod(V(-.16,1.36,.37),V(-.05,1.52,.3),.032,M.black,g);mesh(sph(.065,14),M.chrome,-.03,1.55,.28,g);
+ const arm=new T.Group();arm.position.set(.18,1.24,0);rod(V(0,0,0),V(.26,.2,.04),.05,sk,arm);rod(V(.26,.2,.04),V(.36,.52,.06),.045,sk,arm);mesh(sph(.06,12),sk,.37,.55,.06,arm);g.add(arm);g.arm=arm;danc.push(g);return g};
+const mesas=[],cc=[],cxa=(n,x,z,q,f,t,s=1)=>{const c=caixa(n);cc.push(c);add(put(c,x,0,z,q),f,t,s)};
+const set=(f,t,s,z)=>{const g=new T.Group(),m=mesa();m.scale.setScalar(.72);m.position.z=.5;m.remove(m.lap);mesas.push(m);g.add(m);g.add(put(dj(),0,.28,-.35));g.add(put(cantora(),1.42,0,1.0,-.15));mesh(box(1.4,.28,.8),M.black,0,.14,-.35,g);add(put(g,0,0,z),f,t,s)};
+set(0,0,1.1,.5);set(1,1,1.2,.5);set(2,2,1.35,.6);
+cxa(1,-1.85,-.5,.35,0,0,.85);cxa(1,1.85,-.5,-.35,0,0,.85);
+cxa(2,-2.55,-.1,.35,1,1,.9);cxa(2,2.55,-.1,-.35,1,1,.9);
+cxa(3,-4.05,.5,.35,2,2,.95);cxa(3,4.05,.5,-.35,2,2,.95);cxa(3,-2.85,-.3,.2,2,2,.95);cxa(3,2.85,-.3,-.2,2,2,.95);
+const truss=(w,h,z)=>{const g=new T.Group(),seg=(a,b,ax)=>{const n=Math.round(a.distanceTo(b)/.45),o=ax?V(0,.24,0):V(.24,0,0);rod(a,b,.035,M.chrome,g);rod(a.clone().add(o),b.clone().add(o),.035,M.chrome,g);for(let i=0;i<n;i++)rod(a.clone().lerp(b,i/n).add(i%2?o:V(0,0,0)),a.clone().lerp(b,(i+1)/n).add(i%2?V(0,0,0):o),.018,M.chrome,g)};seg(V(-w,0,z),V(-w,h,z));seg(V(w-.24,0,z),V(w-.24,h,z));seg(V(-w,h,z),V(w,h,z),1);return g};
+const beams=[];const luz=(w,h,z,n,f,t)=>{const g=truss(w,h,z),C=['#ffc629','#ff5a4a','#35d6d8','#ffffff'];for(let i=0;i<n;i++){const p=new T.Group();p.position.set(-w+.7+(2*w-1.4)*i/(n-1),h-.1,z+.1);mesh(cyl(.12,.17,.3,16),M.black,0,-.1,0,p);const cg=cyl(.1,.75,h,24,true);cg.translate(0,-h/2-.2,0);const c=new T.Mesh(cg,new T.MeshBasicMaterial({color:C[i%4],transparent:true,opacity:.15,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide}));p.add(c);p.i=i;beams.push(p);g.add(p)}return add(g,f,t)};luz(3.1,3.9,-1.6,5,1,1);luz(4.1,5.2,-2,7,2,2);
+let tl=0;const LC=document.createElement('canvas');LC.width=640;LC.height=256;const lx=LC.getContext('2d'),lt=new T.CanvasTexture(LC);lt.encoding=T.sRGBEncoding;const led=t=>{lx.fillStyle='#c9132f';lx.fillRect(0,0,640,256);lx.save();lx.translate(320,128);lx.rotate(t*.15);for(let i=0;i<14;i++){lx.rotate(6.283/14);lx.fillStyle=i%2?'#e8412f':'#a90d27';lx.beginPath();lx.moveTo(0,0);lx.lineTo(480,-105);lx.lineTo(480,105);lx.fill()}lx.restore();lx.textAlign='center';lx.font='78px "Bowlby One",Impact';lx.fillStyle='#3b0718';lx.fillText('FORRÓ DU HF',323,160);lx.fillStyle='#ffc629';lx.fillText('FORRÓ DU HF',320,154);lt.needsUpdate=true};led(0);
+const LG=new T.Group();mesh(box(5.5,2.3,.14),M.black,0,0,-.09,LG);const lm=mesh(new T.PlaneGeometry(5.3,2.12),new T.MeshBasicMaterial({map:lt,toneMapped:false}),0,0,0,LG);lm.castShadow=false;LG.position.set(0,3.75,-2.35);add(LG,2,2);
+const povo=[];const crowd=(n,r0,f,t)=>{const g=new T.Group();for(let i=0;i<n;i++){const p=new T.Group(),c=std(['#ffc629','#fff6e6','#12a3a8','#ff7a3a','#e2243a'][i%5],.7);mesh(cyl(.13,.19,.62,12),c,0,.4,0,p);mesh(sph(.14,12),std(['#8a5232','#c98c62','#5d3420'][i%3],.7),0,.86,0,p);const row=i%3,a=.72+(i/n)*1.7;p.position.set(Math.cos(a)*(r0+row*.48),-.36,Math.sin(a)*(r0+row*.48)*.86);p.y0=-.36;povo.push(p);g.add(p)}add(g,f,t)};crowd(9,3.3,0,0);crowd(20,4.3,1,1);crowd(36,5.5,2,2);
+let now=-1,dist=1,dT=1;setShow=n=>{now=n;dT=[.74,.93,1.18][n]};setShow(st.show);items.forEach(i=>{if(i.on(now)){i.k=1}});dist=dT;
+D.upd=(t,dt)=>{items.forEach((i,j)=>{const g=i.on(now)?1:0;i.k+=(g-i.k)*Math.min(1,dt*(g?5+j%4:14));const e=i.k,b=g?e*(1+.9*(1-e)*e):e;i.o.visible=e>.01;i.o.scale.setScalar(Math.max(.001,b*i.s))});dist+=(dT-dist)*Math.min(1,dt*4);D.root.scale.setScalar(1/dist);D.root.position.y=.25-(1/dist-1)*.1;if(!calm){danc.forEach((g,i)=>{g.rotation.z=Math.sin(t*5.2+i)*(g.arm?.08:.05);if(g.arm)g.arm.rotation.z=Math.sin(t*5.2)*.22});povo.forEach((p,i)=>{p.position.y=p.y0+Math.abs(Math.sin(t*5.2+i*1.3))*.12;p.rotation.y=Math.sin(t*2.6+i)*.5});mesas.forEach(m=>m.disc.forEach(d=>d.rotation.y-=dt*3));const pu=Math.max(0,Math.sin(t*10.4))**3;cc.forEach(c=>c.cones.forEach(o=>o.position.z=.46+pu*.09));beams.forEach(b=>{b.rotation.z=Math.sin(t*1.1+b.i*.9)*.4;b.rotation.x=-.28+Math.sin(t*.8+b.i)*.2});if(now==2&&t-tl>.06){tl=t;led(t)}}};
+}catch(e){console.warn(e);for(const id of['#stage','#dio'])if(!$(id).querySelector('canvas'))$(id).style.display='none';$('.hint').style.display='none'}
+}</script></body></html>
